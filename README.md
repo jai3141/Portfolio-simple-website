@@ -22,4 +22,4 @@ The main goal of this project is to create a simple and elegant portfolio websit
 
 🚀 Live Demo
 
-Click here to view my portfolio 
+Click here to view my portfolio [Link] 
