@@ -21,5 +21,5 @@ CSS3 (Basic Styling)
 The main goal of this project is to create a simple and elegant portfolio website to represent myself professionally and provide a place to share my work with recruiters and visitors.
 
 🚀 Live Demo
-
+https://jai3141.github.io/Portfolio-simple-website/
 Click here to view my portfolio [Link] 
